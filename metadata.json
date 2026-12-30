@@ -1,0 +1,6 @@
+{
+  "name": "College Event Registration Portal",
+  "description": "A modern, accessible, responsive College Event Registration Website for student technical workshops built with HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
